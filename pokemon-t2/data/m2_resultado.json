@@ -1,0 +1,16 @@
+{
+  "n_batalhas": 11141,
+  "acc_val_media": 0.553081986834231,
+  "acc_val_std": 0.0019575616078750884,
+  "auc_val_media": 0.5738493082380991,
+  "auc_val_std": 0.001634634737460572,
+  "tempo_treino_por_semente_s": 0.4761089600040577,
+  "tempo_total_s": 6.421152099996107,
+  "sementes": 5,
+  "epocas": 100,
+  "eta0": 0.001,
+  "exata_acc_val": 0.5535607420706165,
+  "exata_auc_val": 0.5734868066620052,
+  "exata_logloss_val": 0.6852638962269267,
+  "maioritaria_acc_val": 0.5068821065230401
+}

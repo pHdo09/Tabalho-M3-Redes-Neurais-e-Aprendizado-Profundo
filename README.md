@@ -83,14 +83,9 @@ checkpoints/       (não versionado) pesos da rede
 - Fonte: replays públicos do Pokémon Showdown (https://replay.pokemonshowdown.com), obtidos pela interface pública,
   com pausas entre as requisições e uso acadêmico e não comercial.
 - Não há nomes de usuário nos arquivos gerados, e os replays **não são redistribuídos** neste repositório.
-- Licença e termos de uso: [PREENCHER: resultado da leitura dos termos do Showdown].
 
 ## Observações importantes
 - **A coleta não é exatamente reprodutível:** a busca do site devolve os replays mais recentes (cerca de 5.000 por consulta),
   então uma nova coleta traz outras batalhas. Os resultados do artigo estão em `results/`.
 - A divisão é por data; o teste é consultado uma única vez, e o `TEST_USED.lock` impede uma segunda consulta.
 - Os valores do baseline no M3 vêm da regressão logística exata (determinística); o SGD foi usado só para desenhar a curva do M2.
-
-## Contribuições
-- Pedro Henrique Ito Rocha: [PREENCHER]
-- Felipe Tatsuyuki Matsuo: [PREENCHER]
